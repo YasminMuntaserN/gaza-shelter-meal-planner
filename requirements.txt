@@ -1,0 +1,7 @@
+numpy==2.4.4
+pandas==3.0.3
+scikit-learn==1.8.0
+joblib==1.5.3
+streamlit==1.58.0
+# Keep Streamlit's static file responses compatible with its gzip middleware.
+starlette==1.3.1
